@@ -85,4 +85,4 @@ Include your MiD version, Windows version, game version, loader and the steps th
 
 ---
 
-<p align="center"><strong>MiD Client</strong> &nbsp; · &nbsp; KodaCodeStudio</p>
+<p align="center"><strong>MiD Client</strong> &nbsp;
