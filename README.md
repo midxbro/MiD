@@ -1,2 +1,2 @@
-# MiD-CLIENT
+# MiD
 MiD Client — A clean, lightweight Minecraft launcher built for performance, simplicity, and seamless gameplay.
