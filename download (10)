@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env*
+*.exe
+*.zip
+.DS_Store

@@ -1,0 +1,28 @@
+name: Report a bug
+description: Tell us what happened in MiD or on the download page.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public report. Remove tokens, email addresses, private paths and account details. For security issues read SECURITY.md first."
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did this happen?
+      options: [Website, Windows setup, Windows portable, Launcher, In-game HUD]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App and system versions
+      placeholder: "0.1.0 Beta, Windows 11, Fabric 26.4.1"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include what you expected and what happened instead.
+    validations:
+      required: true
